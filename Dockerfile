@@ -5,6 +5,7 @@ RUN apt-get update && apt-get install -y \
     libssl-dev \
     libbrotli-dev \
     libpng-dev \
+    libzip-dev \
     libjpeg-dev \
     libfreetype6-dev \
     default-mysql-client \
